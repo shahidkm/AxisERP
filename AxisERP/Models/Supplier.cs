@@ -1,0 +1,18 @@
+﻿namespace AxisERP.Models
+{
+
+    public class Supplier
+    {
+        public int SupplierId { get; set; }
+        public string Name { get; set; }
+        public string GSTNumber { get; set; }
+        public string Phone { get; set; }
+        public string Email { get; set; }
+        public string Address { get; set; }
+
+        public ICollection<SupplierContact> SupplierContacts { get; set; }
+        public ICollection<PurchaseOrder> PurchaseOrders { get; set; }
+        public ICollection<VendorBill> VendorBills { get; set; }
+    }
+
+}
